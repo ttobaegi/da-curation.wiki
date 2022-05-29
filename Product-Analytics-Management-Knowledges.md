@@ -1,15 +1,21 @@
 > Product Analytics/Management Knowledges
 
+## 애자일
+소프트웨어 개발에서 흔히 사용되는 프로젝트 관리법 Agile
+```
+짧은 단위로 작업을 진행하고 진척 상황을 평가하는 방식
+```
+- 애자일 중심적인 환경에서는 주기적으로 유저 리서치를 계획하고 실행한다. 
 
 ## 브랜드 재정렬
-Brand realignment 
+Brand realignment
 ```
 브랜드의 색, 폰트, 아이덴티티 등을 맞춤
 ```
 
 
 
-## _FE/BE_
+## FE/BE
 - FE Front-End 프론트엔드
 ```
 웹 사이트에서 사용자가 상호작용하는 영역
@@ -21,7 +27,7 @@ Brand realignment
 
 
 
-## _Persona_ 페르소나 
+## Persona 페르소나 
 ```
 이익, 목표, 특성 등을 공유하는 사용자 그룹을 대표하는 실제 데이터를 기반으로 한 가상의 프로필
 ```
