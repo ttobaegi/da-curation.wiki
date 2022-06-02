@@ -1,8 +1,8 @@
 
 ## Data Literacy
-
-- [ ] [데이터 문해력](http://www.kyobobook.co.kr/product/detailViewKor.laf?ejkGb=KOR&mallGb=KOR&barcode=9788965402916&orderClick=LAG&Kc=)
-- [ ] [데이터 읽기의 기술](http://www.kyobobook.co.kr/product/detailViewKor.laf?ejkGb=KOR&mallGb=KOR&barcode=9788935212927&orderClick=LAG&Kc=)
+- [ ] [로지컬 씽킹]
+- [ ] [데이터 문해력]
+- [ ] [데이터 읽기의 기술]
 - [ ] 팩트풀니스
 - [ ] 린 분석
 
