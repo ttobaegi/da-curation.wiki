@@ -1,7 +1,7 @@
 
 ## Data Literacy
 - [ ] [로지컬 씽킹](https://github.com/ttobaegi/business/labels/%EB%A1%9C%EC%A7%80%EC%BB%AC%20%EC%94%BD%ED%82%B9)
-- [ ] [데이터 문해력](https://github.com/ttobaegi/business/issues?q=is%3Aissue+is%3Aopen+label%3A%22%EB%8D%B0%EC%9D%B4%ED%84%B0+%EB%AC%B8%ED%95%B4%EB%A0%A5%22)
+- [ ] [데이터 문해력](https://github.com/ttobaegi/business/labels/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%AC%B8%ED%95%B4%EB%A0%A5)
 - [ ] [데이터 읽기의 기술]
 - [ ] 팩트풀니스
 - [ ] 린 분석
