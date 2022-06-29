@@ -12,7 +12,7 @@
 
 ## Product Owner
 - [ ] [판교의 젊은 기획자들](http://www.kyobobook.co.kr/product/detailViewKor.laf?ejkGb=KOR&mallGb=KOR&barcode=9791191439014&orderClick=LEA&Kc=)
-- [ ] 순서파괴
+- [ ] [순서파괴](https://github.com/ttobaegi/book-logs/issues?q=is%3Aissue+is%3Aopen+label%3A%EC%88%9C%EC%84%9C%ED%8C%8C%EA%B4%B4)
 - [ ] [인스파이어드](http://www.kyobobook.co.kr/product/detailViewKor.laf?ejkGb=KOR&mallGb=KOR&barcode=9791188621484&orderClick=LAG&Kc=)
 - [ ] 아이디어 불패의 법칙
 - [ ] 린 스타트업
